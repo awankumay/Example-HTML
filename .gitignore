@@ -1,0 +1,22 @@
+# Ignore environment variable files
+.env
+.env.*
+
+# Ignore backup files
+*.bak*
+*.backup*
+*~
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore node_modules if using Node.js
+node_modules/
+vendor/
+
+# Ignore log files
+*.log
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
